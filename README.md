@@ -1,5 +1,7 @@
 # Vercel RoBoT (Voice-Controlled 3D Robot)
 
+![Project banner](./assets/banner.svg)
+
 A voice-controlled 3D robot web app project (TanStack Start/React) with AI/voice interaction features.
 
 ## Live / Demo
